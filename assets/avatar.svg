@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">抽象個人頭像</title>
+  <desc id="desc">以幾何形狀構成的專業個人識別頭像。</desc>
+  <rect width="240" height="240" fill="#edf2ef"/>
+  <path d="M0 188 240 54v186H0z" fill="#cfded8"/>
+  <path d="M42 42h156v156H42z" fill="#fbfaf6" stroke="#17211d" stroke-width="4"/>
+  <circle cx="120" cy="92" r="38" fill="#0f766e"/>
+  <path d="M68 194c7-41 30-64 52-64s45 23 52 64z" fill="#d84e3f"/>
+  <path d="M82 76c14-26 44-34 71-17-7 6-18 9-31 9-16 0-29 3-40 8z" fill="#17211d"/>
+  <circle cx="105" cy="96" r="4" fill="#fbfaf6"/>
+  <circle cx="137" cy="96" r="4" fill="#fbfaf6"/>
+  <path d="M109 116c8 7 17 7 25 0" fill="none" stroke="#fbfaf6" stroke-linecap="round" stroke-width="5"/>
+  <path d="M54 55h40v8H54zM146 177h40v8h-40z" fill="#b17b12"/>
+</svg>

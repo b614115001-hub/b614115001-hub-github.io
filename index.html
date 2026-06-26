@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="個人自我介紹電子名片，包含簡介、專長、作品亮點與聯絡方式。"
+    />
+    <title>林安 | 個人電子名片</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="profile" aria-labelledby="profile-name">
+        <div class="identity">
+          <img
+            class="avatar"
+            src="assets/avatar.svg"
+            width="240"
+            height="240"
+            alt="林安的個人識別頭像"
+          />
+          <div class="title-block">
+            <p class="eyebrow">Personal Business Card</p>
+            <h1 id="profile-name">林安</h1>
+            <p class="role">產品設計師 / 前端開發者</p>
+            <p class="intro">
+              我擅長把模糊的想法整理成清楚、好用、可落地的數位體驗。重視使用者感受，也喜歡把細節做到剛剛好的程度。
+            </p>
+          </div>
+        </div>
+
+        <nav class="actions" aria-label="聯絡方式">
+          <a class="button primary" href="mailto:hello@example.com">
+            <span aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 6.5h16v11H4z" />
+                <path d="m4 7 8 6 8-6" />
+              </svg>
+            </span>
+            聯絡我
+          </a>
+          <a class="button" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+            <span aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M8 10v8" />
+                <path d="M8 7.2v.1" />
+                <path d="M12 18v-4.2c0-2.2 3.8-2.4 3.8 0V18" />
+                <path d="M4.5 4.5h15v15h-15z" />
+              </svg>
+            </span>
+            LinkedIn
+          </a>
+          <a class="button" href="tel:+886900000000">
+            <span aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M6.8 4.8 9.3 4l2 4-1.6 1.2c.9 1.8 2.3 3.2 4.1 4.1l1.2-1.6 4 2-.8 2.5c-.3 1-1.2 1.6-2.2 1.5C9.9 17.1 5 12.2 4.4 6c-.1-1 .5-1.9 1.5-2.2z" />
+              </svg>
+            </span>
+            電話
+          </a>
+          <button class="button" type="button" data-copy="hello@example.com">
+            <span aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M8 8h10v12H8z" />
+                <path d="M6 16H4V4h12v2" />
+              </svg>
+            </span>
+            複製 Email
+          </button>
+          <button class="button" type="button" data-vcard>
+            <span aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 3v12" />
+                <path d="m8 11 4 4 4-4" />
+                <path d="M5 19h14" />
+              </svg>
+            </span>
+            下載名片
+          </button>
+        </nav>
+      </section>
+
+      <section class="details" aria-label="個人資訊">
+        <div class="detail-panel accent-teal">
+          <p class="panel-label">About</p>
+          <h2>我正在尋找能把設計與技術連在一起的合作。</h2>
+          <p>
+            從需求訪談、資訊架構、介面設計到前端實作，我習慣用清楚的節奏推進專案，讓團隊能快速看見方向。
+          </p>
+        </div>
+
+        <div class="detail-panel accent-coral">
+          <p class="panel-label">Skills</p>
+          <ul class="skill-list">
+            <li>UI / UX 設計</li>
+            <li>品牌識別與視覺系統</li>
+            <li>HTML / CSS / JavaScript</li>
+            <li>原型設計與使用者測試</li>
+          </ul>
+        </div>
+
+        <div class="detail-panel accent-gold">
+          <p class="panel-label">Highlights</p>
+          <div class="stats" aria-label="作品亮點">
+            <div>
+              <strong>6+</strong>
+              <span>年實務經驗</span>
+            </div>
+            <div>
+              <strong>28</strong>
+              <span>完成專案</span>
+            </div>
+            <div>
+              <strong>12</strong>
+              <span>合作產業</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <p class="notice" aria-live="polite" data-notice></p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
